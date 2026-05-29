@@ -51,7 +51,7 @@
 
 ### 1. 克隆代码与安装依赖
 ```bash
-git clone [https://github.com/Xuenew/wechat-ai-summarizer.git](https://github.com/Xuenew/wechat-ai-summarizer.git)
+git clone git@github.com:Xuenew/wechat-ai-summarizer.git
 cd wechat-ai-summarizer
 pip install -r requirements.txt
 ```
